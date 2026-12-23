@@ -35,7 +35,7 @@ output wire [31:0] inst
     //  synthesis, imem reads as constant zero and the entire datapath
     //  is optimised away — the utilisation report then shows 1 LUT.
     // ---------------------------------------------------------------
-     $readmemh ("C:/Users/pc/Documents/RTL/programme.hex",mem);
+  $readmemh("sw/programme.hex", mem);
     end
      assign inst = mem [ addr [31:2]];
 endmodule
